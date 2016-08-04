@@ -40,7 +40,7 @@ For those who thinks the black text looks weird on the colored button and wanted
 ![Light theme colored button](https://raw.githubusercontent.com/andhie/ZooperkoolApp/master/screenshot/colored-white.png)
 
 ## Text Readability
-In order for test to be readable comfortably and for accessibility purpose, it is recommended to have a background to text color contrast ratio of >3.0 (higher value the better).
+In order for text to be readable and for accessibility purpose, it is recommended to have a color contrast ratio of >3.0 (higher value the better).
 
 Given that our `colorAccent` (button background) is `#FF4081`.
 

@@ -33,7 +33,7 @@ For those who thinks the black text looks weird on the colored button and wanted
 <Button
     android:id="@+id/login"
     style="@style/Widget.AppCompat.Button.Colored"
-    android:theme="@style/ThemeOverlay.AppCompat.Dark"
+    android:theme="@style/ThemeOverlay.AppCompat.Light"
     ... />
 ```
 

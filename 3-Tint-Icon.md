@@ -55,3 +55,5 @@ You can easily provide a touch feedback by using `?selectableItemBackground` or 
     android:background="?selectableItemBackgroundBorderless"
     app:srcCompat="@drawable/ic_visibility" />
 ```
+
+![circle ripple on icon press](https://raw.githubusercontent.com/andhie/ZooperkoolApp/master/screenshot/icon-tint.png)

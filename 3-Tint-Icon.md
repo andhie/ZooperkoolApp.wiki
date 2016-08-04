@@ -37,7 +37,10 @@ pwVisible.setImageDrawable(drawable);
 ```
 
 # Age of Vectors
-If you take a look in res/drawable/ic_visibility.xml, the eye icon is actually a Vector instead of the usual PNGs. Vector are supported on Android Lollipop API 21 onwards. This eliminates the needs of generating PNGs for every screen density (-mdpi, -hdpi, -xhdpi, -xxhdpi) and reduces the size of APKs. Read more on [AppCompat — Age of the vectors](https://goo.gl/iqveuD) by @chrisbanes. Don't forget to test on pre-Lollipop devices in case you forgot to enable something.
+If you take a look in res/drawable/ic_visibility.xml, the eye icon is actually a Vector instead of the usual PNGs. Vector are supported on Android Lollipop API 21 onwards. This eliminates the needs of generating PNGs for every screen density (-mdpi, -hdpi, -xhdpi, -xxhdpi) and reduces the size of APKs. 
+
+Read more on [AppCompat — Age of the vectors](https://goo.gl/iqveuD) by @chrisbanes.  
+p/s: Don't forget to test on pre-Lollipop devices in case you forgot to enable something.
 
 # Touch feedback
 It is common to see clicking on Views does not provide touch feedback. This is important as it gives confidence to your user that the app received the command. If there is no touch feedback and the operation is slow, users may click multiple times causing your methods called repeatedly. It may even cause a crash in certain cases depends on how you handle multiple methods calls.

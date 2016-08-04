@@ -1,6 +1,6 @@
 Welcome to the ZooperkoolApp wiki!
 
-This is a sample app created for Google I/O Extended 2016 Kuala Lumpur. It is intended to be paired with the talk [Android themes & styles demystified - Google I/O 2016](https://youtu.be/TIHXGwRTMWI) 
+This is a sample app created for Google I/O Extended 2016 Kuala Lumpur. It is intended to be paired with the talk [Android themes & styles demystified - Google I/O 2016](https://goo.gl/h7M9B5) 
 
 Start by checking out the source and change to branch 1-Base-App
 

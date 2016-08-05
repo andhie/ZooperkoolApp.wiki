@@ -50,3 +50,11 @@ While this is an easy way to achieve what you need, this causes a performance pr
 Watch [Android Performance Patterns: Understanding Overdraw](https://goo.gl/4ljTWN) for more info. #perfmatters
 
 Since we already themed our windowBackground, we can remove the `android:background` attribute from the `ScrollView`, indirectly reducing Overdraw
+
+# Scenario
+Here are some example of scenarios that you can use `android:windowBackground` to your advantage
+
+1. A Splashscreen
+2. A Light themed app that allow viewing photos in fullscreen mode (usually dark background)
+3. Screens where you use PNG/JPG image as background (provide multiple density or you will get OutOfMemory)
+4. App background color that is different than default
